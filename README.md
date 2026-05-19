@@ -8,4 +8,4 @@
 
 - [Repo Link](https://github.com/krutarth-pipaliya-simform/practical-2-config)
 - [PR Link](https://github.com/krutarth-pipaliya-simform/practical-2-config/pull/1)
-- [Live Link](chore-config.practical-2-config.pages.dev)
+- [Live Link](https://chore-config.practical-2-config.pages.dev)
